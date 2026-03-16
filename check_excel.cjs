@@ -1,0 +1,10 @@
+const XLSX = require('xlsx');
+const workbook = XLSX.readFile('/Users/gelvir/Documents/Apps/Agile Pulse/Agile_Pulse_Insights Sample Results Analysis.xlsx');
+const sheet = workbook.Sheets[workbook.SheetNames[0]];
+const data = XLSX.utils.sheet_to_json(sheet, {header: 1});
+console.log("Total rows:", data.length);
+console.log("Row 36:", data[35]);
+console.log("Row 37:", data[36]);
+console.log("Row 38:", data[37]);
+console.log("Row 39:", data[38]);
+console.log("Row 40:", data[39]);
